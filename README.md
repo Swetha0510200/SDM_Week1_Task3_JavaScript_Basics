@@ -1,4 +1,4 @@
-
+https://swetha0510200.github.io/SDM_Week1_Task3_JavaScript_Basics/
 # JavaScript Basics – 10 Practical Exercises
 
 ## Project Description
